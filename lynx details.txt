@@ -1,0 +1,74 @@
+1. Brand Identity
+
+Brand Name: LYNX
+
+Concept: Premium, performance-driven polo & T-shirt brand blending style + smart fabric tech.
+
+Tagline Options:
+
+“No Stains. No Odor. No Limits.” ✅ (final)
+
+“We sell trust, not just clothes.” (earlier concept)
+
+Category: Premium lifestyle apparel
+
+Positioning: Intelligent clothing for modern achievers — fashion meets function.
+
+2. Product Concept & Fabric Requirements
+
+Core Fabric USPs:
+
+Anti-Stain: Water & liquid roll-off technology.
+
+Anti-Odor: Odor-resistant fibers for freshness.
+
+Breathable & Stretchable: Light as air, soft as a breeze.
+
+UV Protection & CoolTech: Lowers body temperature by up to 3°.
+
+Sustainable: Longer wear, fewer washes → water-saving.
+
+Short manufacturer pitch:
+
+“We’re building a smart-fabric premium polo brand called LYNX.
+We need custom-made, high-quality breathable & stretchable fabric with anti-stain, anti-odor, and cool-tech finishes — suitable for all-day comfort and luxury feel. We’d like to discuss fabric composition, GSM, color options, and finishing technologies.”
+
+3. Brand Theme & Symbolism
+
+Original inspiration from animal branding (Ferrari = horse, Lamborghini = bull).
+
+Explored names like Aquila (Eagle), Phoenix, but finalized LYNX — a sharp, fast, intelligent predator.
+
+Visual theme: sleek, bold, minimalistic luxury — claw-mark “X” logo concept.
+
+Color palette: black, steel grey, navy blue, silver accents.
+
+4. Brand Extension Concept
+
+Future collection names under LYNX SmartWear.
+
+Core promise: “Next-generation apparel engineered for confidence and performance.”
+
+5. Department Structure (for scaling brand operations)
+Department	Key Responsibility
+1. Brand Strategy & Research	Brand story, audience, market gaps
+2. Design & Product Development	Fabric testing, fit, colorways
+3. Production & Quality Control	Manufacturer coordination, QC
+4. Website & E-Commerce	Shopify store, UX, payment flow
+5. Order Management & Fulfillment	Orders, inventory, returns
+6. Shipping & Logistics	Packaging, courier tie-ups
+7. Customer Support	Queries, refunds, CRM
+8. Marketing & Meta Ads	Paid ads, UGCs, influencer collabs
+9. Content Creation & Editing	Shoots, reels, visuals
+10. Analytics & Performance	Ad metrics, ROI
+11. Finance & Legal	GST, MSME, trademark, margins
+12. Partnerships & PR	Brand tie-ups, press, ambassadors
+6. 3D Website / Shopify Vision
+
+Plan: 3D interactive homepage showcasing the polo.
+
+Format: video hero section + WebGL (Three.js) interactions.
+
+Created HTML prototype planned to integrate with Shopify as a section.
+
+Video intro planned for home banner.
